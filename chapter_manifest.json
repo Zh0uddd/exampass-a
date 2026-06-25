@@ -1,0 +1,49 @@
+{
+  "target_dir": "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt",
+  "epa_dir": "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\EPA",
+  "chapters": {
+    "微积分B ppt": {
+      "bundle_path": "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\.epa_work\\chapters\\微积分B ppt\\_extraction_bundle.json",
+      "work_dir": "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\.epa_work\\chapters\\微积分B ppt",
+      "file_count": 34,
+      "image_count": 112,
+      "text_length": 64553,
+      "source_files": [
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第01讲 高阶线性常微分方程.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第02讲 常系数齐次线性微分方程.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第03讲 常系数非齐次线性微分方程.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第04讲 欧拉方程.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第05讲 多元函数的基本概念.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第06讲 偏导数.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第07讲 全微分.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第08讲 多元复合函数求导数.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第09讲 隐函数的偏导数求导.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第10讲 多元函数微分学的几何应用.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第11讲 方向导数与梯度.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第12讲 多元函数的极值与条件极值.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第13讲 多元函数的泰勒公式.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第14讲 多元函数的导数及其应用习题课.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第15讲 二重积分的概念与性质.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第16讲 二重积分的计算.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第17-18讲 三重积分的概念与计算.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第19讲 重积分的换元法.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第20讲 重积分的应用.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第21讲 重积分习题课.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第22讲 对弧长的曲线积分.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第23讲 对坐标的曲线积分.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第24-25讲 格林公式.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第26讲 对面积的曲面积分.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第27-28讲 对坐标的曲面积分.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第29讲 高斯公式.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第30讲 斯托克斯公式.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第31讲 曲线积分与曲面积分习题课.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第32讲 数值级数的概念与性质.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第33讲 同号级数收敛性的判定法.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第34讲 变号级数收敛性的判定法.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第35讲 幂级数的收敛性与和函数.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第36讲 函数的幂级数展开.pptx",
+        "C:\\Users\\23169\\Desktop\\微积分\\微积分B ppt\\第37讲 傅里叶级数及其收敛性.pptx"
+      ]
+    }
+  }
+}
